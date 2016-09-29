@@ -5,6 +5,7 @@
 
 Avatar Python is configurable through a Dictionary object where you must define the Analyzer, the Emulator and the Target.
 
+
 ***
 `self.configuration = {`
     `"output_directory"          : self.outputDirectory,`
