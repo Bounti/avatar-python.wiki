@@ -37,3 +37,35 @@ Supported targets are listed below :
 
 * SuperspeedJtag library : Avatar-Python uses the SuperspeedJtag library to communicate directly with device through a JTAG interface. Check SuperspeedJtag documentation to see supported chip.
 
+### The Emulator
+
+QEmu is the only one Emulator supported at this time.
+You have to configure two things : 
+
+* Emulator Configuration that defines QEmu starting arguments : 
+`"halt_processor_on_startup": True/False,`
+`"trace_instructions": True/False,`
+`"trace_microops": True/False,`
+`"gdb": "tcp::<address>,server,nowait",`
+`"append": ["-serial", "tcp::8888,server,nowait"],`
+`"qmp": "tcp::<address>,server,nowait",`
+
+* The Virtual machine configuration :+1: 
+`        "architecture": "arm",`
+        `"cpu_model": "cortex-m3",`
+        `"entry_address": 0x10000321,`
+        `"memory_map":   self.emulatorMappedMemory,`
+
+
+`emulator_configuration = {`
+    `"emulator_configuration"  : self.qemu,`
+    `"machine_configuration"   : self.machine,`
+        `"avatar_configuration"      : {`
+            `"gdb_address"                : "<protocol>:<address>:<port>",`
+            `"gdb_additional_arguments"   : ["--data-directory= <path> ")],`
+            `"gdb_path"                   : <path>`
+    `}`
+`}`
+
+
+
