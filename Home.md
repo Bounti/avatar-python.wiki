@@ -16,7 +16,7 @@ Avatar Python is configurable through a Dictionary object where you must define 
 `}`
 ```
 
-The main class of Avatar-Python is System which expose all the available feature.
+The main class of Avatar-Python is System which exposes all the available feature.
 The first argument is the configuration previously defined and some optional arguments such as Debug and Trace.
 
 ```python
