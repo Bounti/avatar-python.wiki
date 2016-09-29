@@ -13,7 +13,7 @@ Avatar Python is configurable through a Dictionary object where you must define 
         `"emulator"                  : {"name" : "emulator",    "configuration": emulator_configuration },`
         `"target"                    : {"name" : "target", "configuration": target_configuration },`
 `}`
-
+***
 
 
 The main class of Avatar-Python is System which expose all the available feature.
