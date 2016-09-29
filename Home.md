@@ -50,7 +50,7 @@ You have to configure two things :
 `"append": ["-serial", "tcp::8888,server,nowait"],`
 `"qmp": "tcp::<address>,server,nowait",`
 
-* The Virtual machine configuration :+1: 
+* The Virtual machine configuration :
 `        "architecture": "arm",`
         `"cpu_model": "cortex-m3",`
         `"entry_address": 0x10000321,`
