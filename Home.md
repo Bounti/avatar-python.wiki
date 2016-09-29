@@ -6,22 +6,22 @@
 Avatar Python is configurable through a Dictionary object where you must define the Analyzer, the Emulator and the Target.
 
 
-***
-`self.configuration = {`
-    `"output_directory"              : self.outputDirectory,`
+```python
+`configuration = {`
+    `"output_directory"              : <output directory>,`
     `"configuration_directory"       : os.getcwd(),`
         `"analyzer"                  : {"name" : "analyzer",     "configuration": analyzer_configuration },`
         `"emulator"                  : {"name" : "emulator",    "configuration": emulator_configuration },`
         `"target"                    : {"name" : "target", "configuration": target_configuration },`
 `}`
-***
-
+```
 
 The main class of Avatar-Python is System which expose all the available feature.
 The first argument is the configuration previously defined and some optional arguments such as Debug and Trace.
 
-`avatar = System(conf.getConfiguration(), ["--debug", "--trace"])`
-
+```python
+`avatar = System(configuration, ["--debug", "--trace"])`
+```
 
 Next you need to fill Analyzer/Emulator/Target 'configuration' fields : 
 
@@ -45,20 +45,24 @@ QEmu is the only one Emulator supported at this time.
 You have to configure two things : 
 
 * Emulator Configuration that defines QEmu starting arguments : 
+```python
 `"halt_processor_on_startup": True/False,`
 `"trace_instructions": True/False,`
 `"trace_microops": True/False,`
 `"gdb": "tcp::<address>,server,nowait",`
 `"append": ["-serial", "tcp::8888,server,nowait"],`
 `"qmp": "tcp::<address>,server,nowait",`
+```
 
 * The Virtual machine configuration :
+```python
 `"architecture": "arm",`
 `"cpu_model": "cortex-m3",`
 `"entry_address": 0x10000321,`
 `"memory_map":   self.emulatorMappedMemory,`
+```
 
-
+```python
 `emulator_configuration = {`
     `"emulator_configuration"  : self.qemu,`
     `"machine_configuration"   : self.machine,`
@@ -68,7 +72,7 @@ You have to configure two things :
             `"gdb_path"                   : <path>`
     `}`
 `}`
-
+```
 
 
 
