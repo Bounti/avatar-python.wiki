@@ -8,8 +8,8 @@ Avatar Python is configurable through a Dictionary object where you must define 
 
 ***
 `self.configuration = {`
-    `"output_directory"          : self.outputDirectory,`
-    `"configuration_directory"   : os.getcwd(),`
+    `"output_directory"              : self.outputDirectory,`
+    `"configuration_directory"       : os.getcwd(),`
         `"analyzer"                  : {"name" : "analyzer",     "configuration": analyzer_configuration },`
         `"emulator"                  : {"name" : "emulator",    "configuration": emulator_configuration },`
         `"target"                    : {"name" : "target", "configuration": target_configuration },`
