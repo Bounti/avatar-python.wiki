@@ -79,3 +79,13 @@ You have to configure three things :
 ```python
 {"size": 0xHEX, "name": "A_NAME", "map": [{"address": 0xHEX, "type": "CODE/DATA", "permissions": "wrx"}]},
 ```
+
+
+### The Analyzer
+
+For Klee refer to : 
+
+For S2E refer to : 
+
+For Angr refer to : 
+
