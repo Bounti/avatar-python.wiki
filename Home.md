@@ -83,10 +83,9 @@ You have to configure three things :
 
 ### The Analyzer
 
-For Klee refer to [Kleeeee](Klee)
+For Klee refer to the page [here](Klee)
 
-For S2E refer to : 
+For S2E refer to the page [here](S2E)
 
-
-For Angr refer to : 
+For Angr refer to the page [here](Angr)
 
