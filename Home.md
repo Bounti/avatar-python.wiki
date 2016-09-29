@@ -42,7 +42,20 @@ Supported targets are listed below :
 ### The Emulator
 
 QEmu is the only one Emulator supported at this time.
-You have to configure two things : 
+
+```python
+`emulator_configuration = {`
+    `"emulator_configuration"  : <qemu arguments>,`
+    `"machine_configuration"   : <machine json>,`
+        `"avatar_configuration"      : {`
+            `"gdb_address"                : "<protocol>:<address>:<port>",`
+            `"gdb_additional_arguments"   : ["--data-directory= <path> ")],`
+            `"gdb_path"                   : <path>`
+    `}`
+`}`
+```
+
+You have to configure three things : 
 
 * Emulator Configuration that defines QEmu starting arguments : 
 ```python
@@ -59,25 +72,10 @@ You have to configure two things :
 `"architecture": "arm",`
 `"cpu_model": "cortex-m3",`
 `"entry_address": 0x10000321,`
-`"memory_map":   self.emulatorMappedMemory,`
+`"memory_map":   virtual_machine_memory,`
 ```
 
+* The virtual machine memory configuration is dictionary represented as below:
 ```python
-`emulator_configuration = {`
-    `"emulator_configuration"  : self.qemu,`
-    `"machine_configuration"   : self.machine,`
-        `"avatar_configuration"      : {`
-            `"gdb_address"                : "<protocol>:<address>:<port>",`
-            `"gdb_additional_arguments"   : ["--data-directory= <path> ")],`
-            `"gdb_path"                   : <path>`
-    `}`
-`}`
+{"size": 0xHEX, "name": "A_NAME", "map": [{"address": 0xHEX, "type": "CODE/DATA", "permissions": "wrx"}]},
 ```
-
-
-
-***
-
-***
-
-***
