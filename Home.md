@@ -31,6 +31,9 @@ Supported targets are listed below :
 
 * Openocd Telnet : Through a TCP socket, Openocd is listening Telnet commands. This mode is pretty slow...
 
-* Openocd Gdb
-* GDB
-* SuperspeedJtag library
+* Openocd Gdb : Avatar-python implements the GDB-MI protocol to communicate with OpenOcd GDB-Server.
+
+* GDB : The GDB-MI client directly communicates with the GDB stub on the device under test. You need to load the stub before (see How To Load The GDB Stub section).
+
+* SuperspeedJtag library : Avatar-Python uses the SuperspeedJtag library to communicate directly with device through a JTAG interface. Check SuperspeedJtag documentation to see supported chip.
+
