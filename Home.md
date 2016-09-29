@@ -51,10 +51,10 @@ You have to configure two things :
 `"qmp": "tcp::<address>,server,nowait",`
 
 * The Virtual machine configuration :
-`        "architecture": "arm",`
-        `"cpu_model": "cortex-m3",`
-        `"entry_address": 0x10000321,`
-        `"memory_map":   self.emulatorMappedMemory,`
+`"architecture": "arm",`
+`"cpu_model": "cortex-m3",`
+`"entry_address": 0x10000321,`
+`"memory_map":   self.emulatorMappedMemory,`
 
 
 `emulator_configuration = {`
