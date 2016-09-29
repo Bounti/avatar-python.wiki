@@ -71,7 +71,7 @@ You have to configure three things :
 ```python
 `"architecture": "arm",`
 `"cpu_model": "cortex-m3",`
-`"entry_address": 0x10000321,`
+`"entry_address": 0xHEX,`
 `"memory_map":   virtual_machine_memory,`
 ```
 
