@@ -3,7 +3,7 @@
 # Configuration script : 
 
 
-Avatar Python is configurable thought a Dictionary object where you must define the Analyzer, the Emulator and the Target.
+Avatar Python is configurable through a Dictionary object where you must define the Analyzer, the Emulator and the Target.
 
 `self.configuration = {`
     `"output_directory"          : self.outputDirectory,`
@@ -24,4 +24,13 @@ The first argument is the configuration previously defined and some optional arg
 Next you need to fill Analyzer/Emulator/Target 'configuration' fields : 
 
 
+### The Target
 
+The target represents the way you will communicate with the device under test.
+Supported targets are listed below :
+
+* Openocd Telnet : Through a TCP socket, Openocd is listening Telnet commands. This mode is pretty slow...
+
+* Openocd Gdb
+* GDB
+* SuperspeedJtag library
