@@ -21,7 +21,7 @@ The main class of Avatar-Python is System which exposes all the available featur
 The first argument is the configuration previously defined and some optional arguments such as Debug and Trace.
 
 ```python
-`avatar = System(configuration, ["--debug", "--trace"])`
+avatar = System(configuration, ["--debug", "--trace"])
 ```
 
 Next you need to fill Analyzer/Emulator/Target 'configuration' fields : 
@@ -45,35 +45,35 @@ Supported targets are listed below :
 QEmu is the only one Emulator supported at this time.
 
 ```python
-`emulator_configuration = {`
-    `"emulator_configuration"  : <qemu arguments>,`
-    `"machine_configuration"   : <machine json>,`
-        `"avatar_configuration"      : {`
-            `"gdb_address"                : "<protocol>:<address>:<port>",`
-            `"gdb_additional_arguments"   : ["--data-directory= <path> ")],`
-            `"gdb_path"                   : <path>`
-    `}`
-`}`
+emulator_configuration = {
+    "emulator_configuration"  : <qemu arguments>,
+    "machine_configuration"   : <machine json>,
+        "avatar_configuration"      : {
+            "gdb_address"                : "<protocol>:<address>:<port>",
+            "gdb_additional_arguments"   : ["--data-directory= <path> ")],
+            "gdb_path"                   : <path>
+    }
+}
 ```
 
 You have to configure three things : 
 
 * Emulator Configuration that defines QEmu starting arguments : 
 ```python
-`"halt_processor_on_startup": True/False,`
-`"trace_instructions": True/False,`
-`"trace_microops": True/False,`
-`"gdb": "tcp::<address>,server,nowait",`
-`"append": ["-serial", "tcp::8888,server,nowait"],`
-`"qmp": "tcp::<address>,server,nowait",`
+"halt_processor_on_startup": True/False,
+"trace_instructions": True/False,
+"trace_microops": True/False,
+"gdb": "tcp::<address>,server,nowait",
+"append": ["-serial", "tcp::8888,server,nowait"],
+"qmp": "tcp::<address>,server,nowait",
 ```
 
 * The Virtual machine configuration :
 ```python
-`"architecture": "arm",`
-`"cpu_model": "cortex-m3",`
-`"entry_address": 0xHEX,`
-`"memory_map":   virtual_machine_memory,`
+"architecture": "arm",
+"cpu_model": "cortex-m3",
+"entry_address": 0xHEX,
+"memory_map":   virtual_machine_memory,
 ```
 
 * The virtual machine memory configuration is dictionary represented as below:
