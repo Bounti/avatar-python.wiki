@@ -8,6 +8,7 @@ Avatar Python is configurable through a Dictionary object where you must define 
 
 ```python
 `configuration = {`
+    `"version"                       : 1.0`
     `"output_directory"              : <output directory>,`
     `"configuration_directory"       : os.getcwd(),`
         `"analyzer"                  : {"name" : "analyzer",     "configuration": analyzer_configuration },`
