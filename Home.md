@@ -7,14 +7,14 @@ Avatar Python is configurable through a Dictionary object where you must define 
 
 
 ```python
-`configuration = {`
-    `"version"                       : 1.0`
-    `"output_directory"              : <output directory>,`
-    `"configuration_directory"       : os.getcwd(),`
-        `"analyzer"                  : {"name" : "analyzer",     "configuration": analyzer_configuration },`
-        `"emulator"                  : {"name" : "emulator",    "configuration": emulator_configuration },`
-        `"target"                    : {"name" : "target", "configuration": target_configuration },`
-`}`
+configuration = {
+    "version"                       : 1.0
+    "output_directory"              : <output directory>,
+    "configuration_directory"       : os.getcwd(),
+        "analyzer"                  : {"name" : "analyzer",     "configuration": analyzer_configuration },
+        "emulator"                  : {"name" : "emulator",    "configuration": emulator_configuration },
+        "target"                    : {"name" : "target", "configuration": target_configuration },
+}
 ```
 
 The main class of Avatar-Python is System which exposes all the available feature.
